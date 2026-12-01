@@ -157,6 +157,9 @@
     <ClCompile Include="Type Conversion.cpp">
       <Filter>C++</Filter>
     </ClCompile>
+    <ClCompile Include="Virtual Destructor.cpp">
+      <Filter>C++</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="..\switchcontrol.c">

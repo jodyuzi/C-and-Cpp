@@ -175,6 +175,7 @@
     <ClCompile Include="Type Conversion.cpp" />
     <ClCompile Include="typedef.c" />
     <ClCompile Include="Union.c" />
+    <ClCompile Include="Virtual Destructor.cpp" />
     <ClCompile Include="Virtual Function &amp; Abstract Class.cpp" />
     <ClCompile Include="Wild Pointer.c" />
   </ItemGroup>
